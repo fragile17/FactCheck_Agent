@@ -73,7 +73,7 @@ cd factcheck-agent
 pip install -r requirements.txt
 
 # Provide your API key either via environment variable...
-export GEMINI_API_KEY="your-key-here"
+export GEMINI_API_KEY="AQ.Ab8RN6Lw-w3AJYxIIvHIt8rRPKH1bH4zSU_EnTb7GSar0RYrXQ"
 
 # ...or via Streamlit secrets (recommended for consistency with deployment):
 cp .streamlit/secrets.toml.example .streamlit/secrets.toml
